@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    margin: 50px;
+    background-color: rgb(232, 229, 248);
+}
+
+.email {
+    width: 600px;
+    height: 600px;
+    border: 5px solid black;
+    margin: 9% auto;
+    position: relative;
+}
+
+.h1 {
+    color: brown;
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.email-input {
+    position: absolute;
+    top: 230px;
+    left: 5.5%;
+}
+.email-input input{
+    padding: 30px;
+    width: 530px;
+    font-size: 20px;
+    border-radius: 30px;
+}
+
+
+.password-input {
+    position: absolute;
+    top: 350px;
+    left: 5.5%;
+}
+.password-input input{
+    padding: 30px;
+    width: 530px;
+    font-size: 20px;
+    border-radius: 30px;
+}
